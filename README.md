@@ -10,7 +10,16 @@ The process:
 2) Clean up the HackMD file collectively towards the end of the meeting
 3) Push the *.md file here.
 4) Upload slides and link them in the notes.
+
+## 2026
+### [OceanGliders / OG Data Meeting, Jun 2026](https://github.com/OceanGlidersCommunity/meeting_notes/blob/main/2026/2026-06-17_DataMeeting.md)
+### [OceanGliders / OG Vocabulary meeting, Apr 2026](https://github.com/OceanGlidersCommunity/meeting_notes/blob/main/2026/20260427 OG Vocabulary meeting.md)
+
 ## 2025
+### [OceanGliders / OGDMTT vocab meeting, Jun 2025](https://github.com/OceanGlidersCommunity/meeting_notes/blob/main/2025/2025-06-26OGCMTT_MeetingNotes.md)
+### [OceanGliders / OGST meeting Chair Renewal, Jun 2025](https://github.com/OceanGlidersCommunity/meeting_notes/blob/main/2025/OGST meeting_25062025_Chair Renewal.md)
+### [OceanGliders / OGDMTT vocab meeting 19/05/2025, May 2025](https://github.com/OceanGlidersCommunity/meeting_notes/blob/main/2025/2025-05-19_OGDMTTMeeting.md)
+### [OceanGliders / OGDMTT vocab meeting, Apr 2025](https://github.com/OceanGlidersCommunity/meeting_notes/blob/main/2025/OGDMTT_vocab_meeting_April_2025.md)
 ### [OceanGliders / OceanOPS Service Level Agreement meeting, Feb 2025](https://github.com/OceanGlidersCommunity/meeting_notes/blob/main/2025/SLA_meeting_note.md)
 
 ## 2024
